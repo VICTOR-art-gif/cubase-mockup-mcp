@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.cpr
+*.npr
+*.vstpreset
+*.nki
+*.nkm
+*.wav
+*.aif
+*.flac
+*.mp3
+local/
